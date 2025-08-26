@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prep Partner</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='landing.css') }}">
+  <script defer src="landing.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <img class="logo" src="../static/logggoooo.png" alt="Logo">
+    </div>
+  </header>
+
+  <section class="main">
+    <div class="main-content">
+      <h2>Land your Dream Job with Confidence</h2>
+      <p>Get ready with AI-powered mock interviews tailored to your goals.Practice with dynamic question generation, receive instant personalized feedback, tackle CV-based questions, and sharpen your speaking skills through verbal mode powered by real-time speech recognition.</p>
+      <div class="main-buttons">
+        <a href="{{ url_for('index') }}" class="btn primary">Begin Your Journey »</a>  
+      </div>
+    </div>
+  </section>
+
+  <div class="features-extended">
+  <section class="features" id="features">
+    <h3>What We Offer</h3>
+    <p>Explore the powerful capabilities our AI interview assistant brings to your preparation</p>
+    <div class="feature-cards">
+        <div class="card">
+            <h4>AI Mock Interviews</h4>
+            <p>Experience realistic interview simulations with AI tailored to your job goals and skill level.</p>
+          </div>
+          <div class="card">
+            <h4>Smart Question Generation</h4>
+            <p>Get dynamically generated questions across various roles and industries to match real-world interview patterns.</p>
+          </div>
+          <div class="card">
+            <h4>Personalized Feedback</h4>
+            <p>Receive instant, detailed feedback on your answers to improve structure, clarity, and confidence.</p>
+          </div>
+          <div class="card">
+            <h4>CV-Based Questioning</h4>
+            <p>Upload your resume to get questions specifically tailored to your experience, skills, and achievements.</p>
+          </div>
+          <div class="card">
+            <h4>Verbal Practice Mode</h4>
+            <p>Practice speaking your answers out loud with real-time speech recognition and fluency analysis.</p>
+          </div>
+          <div class="card">
+            <h4>User-Friendly Interface</h4>
+            <p>Navigate through different modes easily with an intuitive design built for focused interview prep.</p>
+          </div>          
+    </div>
+  </section>
+  <section class="images-right">
+  
+    <div style="display: flex; align-items: center; margin-bottom: 40px;">
+      <img src="../static/images/picc1.png" alt="Job Search" style="width: 200px; margin-right: 20px;">
+      <div>
+        <h3>Job Seekers Hub</h3>
+        <p>Helping job seekers streamline their search and land the right opportunities.</p>
+      </div>
+    </div>
+  
+    <div style="display: flex; align-items: center; margin-bottom: 40px; flex-direction: row-reverse;">
+      <img src="../static/images/picc2.png" alt="Interview Practice" style="width: 200px; margin-left: 20px;">
+      <div>
+        <h3>Ace the Interview</h3>
+        <p>Practice real-life interview scenarios and build confidence with expert feedback.</p>
+      </div>
+    </div>
+  
+    <div style="display: flex; align-items: center; margin-bottom: 40px;">
+      <img src="../static/images/picc3.png" alt="Graduates" style="width: 200px; margin-right: 20px;">
+      <div>
+        <h3>Graduate Ready</h3>
+        <p>Empowering recent graduates to transition smoothly into the workforce.</p>
+      </div>
+    </div>
+  </section>
+  
+</div>
+</body>
+</html>
